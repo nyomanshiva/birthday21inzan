@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selamat Ulang Tahun, Inzan Yunita 🌸</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="gate" class="screen surface">
+<div id="giftStage"><p class="script gift-hint">Ketuk kotak hadiah untuk membukanya 🎁</p><button id="giftButton" aria-label="Buka hadiah"><span class="giftbox"></span><span class="giftlid"></span><span class="bow"></span></button></div>
+<div id="pinStage" class="pinpanel" hidden><div>🌸</div><h2 id="pinTitle">Untuk Inzan Yunita, Cintaku</h2><p class="muted">Masukkan kode rahasia kita 🌸</p><div id="dots" class="dots"></div><div id="keys" class="keys"></div><p id="error" class="muted" role="status"></p></div>
+</div>
+<div id="petals" aria-hidden="true"></div><div id="flowerscreen" aria-hidden="true"></div>
+<main id="main" hidden>
+<section class="screen hero"><div>
+<div class="eyebrow">✿ &nbsp; Your special day &nbsp; ✿</div>
+<h1><span>Happy</span><span class="script">Birthday</span><span id="heroName">Florence</span></h1>
+<div class="eyebrow" id="dateText">January 08 · The most special day</div>
+<p class="muted" id="candleHint" role="status">Ketuk lilin 2 dulu, lalu lilin 1! 🎂</p>
+<div id="cake" class="cake">
+  <span class="plate"></span>
+  <span class="tier a"></span><span class="tier b"></span><span class="tier c"></span>
+  <div class="number-candles">
+    <button type="button" class="number-candle" id="candle2" aria-label="Matikan lilin angka 2"><span class="number-flame" aria-hidden="true"></span><span class="candle-digit" aria-hidden="true">2</span></button>
+    <button type="button" class="number-candle" id="candle1" aria-label="Matikan lilin angka 1"><span class="number-flame" aria-hidden="true"></span><span class="candle-digit" aria-hidden="true">1</span></button>
+  </div>
+</div>
+<button type="button" id="resetCandles" hidden>Nyalakan kembali lilin</button>
+<p class="glass" id="heroGreeting">Happy Birthday! Florence yang paling istimewa 🌸</p>
+<button id="scrollBtn">Lihat pesan ↓</button>
+</div></section>
+<section class="section" id="letter"><div class="eyebrow">— A letter for you —</div><h2>Surat Untukmu</h2>
+<div class="paper"><div>💌</div><p id="letterText">Sayang, selamat ulang tahun ya, maaf hadiahnya jelek aku cuma bisa ngasi ini semoga kamu suka ya, Terima kasih sudah hadir dan membuat hari-hariku terasa lebih hangat. Semoga semua impianmu terwujud, langkahmu selalu dimudahkan, dan senyummu seperti matahari yang terus menyinari setiap hari yang baru.</p><p class="script signature" id="signature">Dengan segenap cintaku 🌸</p></div></section>
+<section class="section"><div class="eyebrow">— My first gift —</div><h2>Digital Bouquet</h2><p class="muted">Setiap bunga menyimpan pesan kecil untukmu</p>
+<div class="bouquet" id="bouquet"><svg viewBox="0 0 280 245" aria-hidden="true"><g stroke="#8bad87" stroke-width="2" fill="none" id="stems"></g><path d="M113 193 H167 L162 226 Q140 239 118 226 Z" fill="#ee91b3"/><rect x="109" y="190" width="62" height="8" rx="4" fill="#ffadcb"/></svg></div>
+<div id="flowerMessage" class="glass message" role="status">Pilih salah satu bunga 🌷</div></section>
+<section class="section"><div class="eyebrow">— Our memories —</div><h2>Our Story</h2><p class="muted">Perjalanan kecil kita</p><div id="timeline" class="timeline"></div></section>
+<section class="section"><div class="eyebrow">— Little moments —</div><h2>Memory Gallery</h2><p class="muted">Ketuk kartu untuk membuka foto. Tambahkan foto milikmu melalui tombol di bawah.</p>
+<div class="gallery" id="gallery"></div><button id="addPhotos">＋ Tambah foto</button><input hidden type="file" id="photoInput" accept="image/*" multiple></section>
+<section class="section"><div class="eyebrow">— From my heart to yours —</div><h2>Reasons I'm Grateful To Know You</h2><p class="muted">Kocok toples dan ambil sebuah catatan</p>
+<div class="jar" id="jar"></div><button id="shake">🫙 Kocok toplesnya</button>
+<div class="paper note" id="note" role="status">💌<p>Tekan tombol untuk mengambil catatan.</p></div></section>
+<section class="section"><div class="eyebrow">— Songs for us —</div><h2>Our Playlist</h2><p class="muted">Pilih berkas audio dari perangkat untuk memutar lagu favoritmu.</p>
+<div class="glass player"><div class="eyebrow">Now playing</div><div id="disc" class="disc"></div><h3 id="trackName">Belum ada lagu</h3><input id="seek" type="range" min="0" max="100" value="0" aria-label="Posisi lagu"><div class="controls"><button id="prev" aria-label="Sebelumnya">⏮</button><button id="play" aria-label="Putar atau jeda">▶</button><button id="next" aria-label="Berikutnya">⏭</button></div><div id="tracks"></div><button id="addMusic">＋ Tambah lagu</button><input hidden type="file" id="musicInput" accept="audio/*" multiple><audio id="audio"></audio></div></section>
+<footer>Made with vava🌻</footer>
+</main>
+<button id="musicToggle" class="floatmusic" aria-label="Putar atau jeda musik" hidden>♫</button>
+<script src="js/config.js"></script>
+<script src="js/flowers.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
